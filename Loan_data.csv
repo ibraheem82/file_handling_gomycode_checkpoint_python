@@ -1,0 +1,21 @@
+Loan_ID,Customer_Gender,Location,Region,Total_Price,Loan_Amount
+L001,Female,Lagos,South-West,250000,200000
+L002,Male,Abuja,North-Central,500000,450000
+L003,Female,Kano,North-West,180000,150000
+L004,Male,Port Harcourt,South-South,320000,300000
+L005,Female,Ibadan,South-West,275000,250000
+L006,Male,Enugu,South-East,410000,380000
+L007,Female,Kaduna,North-West,150000,120000
+L008,Male,Benin City,South-South,290000,260000
+L009,Female,Jos,North-Central,220000,190000
+L010,Male,Owerri,South-East,360000,330000
+L011,Female,Abeokuta,South-West,195000,170000
+L012,Male,Maiduguri,North-East,130000,100000
+L013,Female,Calabar,South-South,240000,215000
+L014,Male,Zaria,North-West,175000,145000
+L015,Female,Asaba,South-South,310000,280000
+L016,Male,Akure,South-West,205000,180000
+L017,Female,Sokoto,North-West,140000,115000
+L018,Male,Warri,South-South,265000,235000
+L019,Female,Abuja,North-Central,450000,400000
+L020,Male,Lagos,South-West,520000,480000
